@@ -1,0 +1,14 @@
+# NetBeans build files
+/build/
+/dist/
+
+# Compiled files
+*.class
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
